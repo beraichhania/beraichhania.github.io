@@ -1,0 +1,128 @@
+/**Style Premiere page**/
+
+.accueil {background-image: url("images/ciel.jpg");
+        background-size: cover;
+        background-attachment: fixed;}
+
+.fenetre {width : 350px;
+            margin : 150px auto;
+            background-color : #ced4da;
+            margin-top: 120px;
+            color: black;
+            border: 3px outset white;
+            text-align: center;
+            background-position: center;}
+
+.barre {background-color: #03045e;
+        color: white;
+        padding: 5px;
+        border: 3px outset white;
+}
+
+
+.ecran { width : 600px;
+            height : 500px;
+            margin : 100px auto;
+            background-image : url( "images/pc.png");
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position : center;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+}
+
+.bouton { display: inline-block;
+    background-color: #ced4da;   /* Même gris que ta .fenetre */
+    color: black;
+    text-decoration: none;       /* Enlève le soulignement du lien */
+    padding: 5px 25px;           /* Taille du bouton */
+    margin-bottom: 15px;         /* Espace sous le bouton pour qu'il ne colle pas au bord */
+    border: 3px outset white;    /* Même effet 3D que ta fenêtre */
+    cursor: pointer; }
+
+
+/** Style accueil**/
+
+.musee {
+    background-color : #fff1e6;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    gap: 5px;
+    padding: 5px;
+    background-color: #d6d3ce;
+    border-bottom: 2px solid #999;
+}
+
+.navigation a {
+    background: #d6d3ce;
+    border: 3px outset white;
+    padding: 8px 20px;
+    color: black;
+    text-decoration: none;
+    font-family: Georgia, serif;
+}
+
+/* CONTENU */
+
+.contenu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 50px;
+}
+
+/* PARTIE GAUCHE */
+
+.gauche h1 {
+    font-size: 65px;
+    line-height: 0.8;
+    margin-bottom: 20px;
+}
+
+.gauche h2 {
+    color: #35105e;
+    text-decoration: underline;
+    font-style: italic;
+}
+
+.gauche p {
+    font-family: Georgia, serif;
+    max-width: 400px;
+}
+
+/* PARTIE DROITE */
+
+.droite {
+    position: relative;
+    padding-top: 20px;
+}
+
+.fenetre-retro {
+    width: 300px;
+    background-color: #ced4da;
+    border: 3px outset white;
+    padding: 5px;
+    margin: 20px auto;
+}
+
+.fenetre-retro img {
+    width: 100%;
+    display: block;
+}
+
+.barre {
+    background-color: #03045e;
+    color: white;
+    padding: 7px;
+    font-weight: bold;
+}
+
+.socials {
+    margin-left: 100px;
+    margin-top: -30px;
+}
