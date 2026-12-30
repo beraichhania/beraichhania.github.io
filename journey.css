@@ -1,0 +1,58 @@
+/* Style de journey.html uniquement */
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap');
+
+#journey { color: #343B20; font-family: 'Space Grotesk', sans-serif; line-height: 1.6; }
+
+.parcours { max-width: 850px; margin: 0 auto; }
+
+.parcours h1 {
+    font-family: 'Silkscreen', monospace;
+    font-size: clamp(40px, 7vw, 90px);
+    line-height: 1;
+    color: #DDE5B6;
+    text-shadow: 5px 5px 0 #343B20;
+    margin-bottom: 30px;
+}
+
+.carte { background: #dedede; margin-bottom: 35px; transform: rotate(-0.6deg); }
+.carte:nth-of-type(even) { transform: rotate(0.6deg); }
+.carte .fenetre-barre { font-size: 14px; padding: 7px 10px; }
+.carte-contenu { padding: 15px 22px; }
+
+.carte h3 { font-size: 18px; color: #5C1F28; margin-top: 12px; }
+.carte p { margin-bottom: 8px; }
+.carte a { color: #5C1F28; font-weight: bold; }
+
+.parcours a.suite {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #5C1F28;
+    color: #F7F2E8;
+    border: 2px solid #F7F2E8;
+    text-decoration: none;
+    transform: rotate(-2deg);
+}
+
+.sticker-smiski { position: fixed; left: 15px; bottom: 10px; width: 110px; transform: rotate(8deg); }
+
+@media (max-width: 900px) {
+    body#journey { padding: 15px; }
+    #journey .side-navigation { position: static; transform: none; }
+    #journey .side-navigation .navigation { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+    #journey .navigation a { width: 105px; height: 78px; font-size: 12px; }
+    .sticker-smiski { display: none; }
+}
+
+.parcours h1,
+.carte .fenetre-barre,
+.carte h3 {
+    font-family: 'Silkscreen', monospace;
+}
+
+#journey .carte h3,
+#journey .carte p,
+.parcours a.suite {
+    font-family: 'Courier Prime', monospace;
+    font-size: 16px;
+}

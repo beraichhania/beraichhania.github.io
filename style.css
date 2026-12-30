@@ -1,128 +1,508 @@
-/**Style Premiere page**/
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap');
 
-.accueil {background-image: url("images/ciel.jpg");
-        background-size: cover;
-        background-attachment: fixed;}
+/* =========================
+   ACCUEIL - DEUXIEME VERSION
+   ========================= */
 
-.fenetre {width : 350px;
-            margin : 150px auto;
-            background-color : #ced4da;
-            margin-top: 120px;
-            color: black;
-            border: 3px outset white;
-            text-align: center;
-            background-position: center;}
+#accueil {
+    background-color: #343B20;
+    color: #F7F2E8;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
 
-.barre {background-color: #03045e;
-        color: white;
-        padding: 5px;
-        border: 3px outset white;
+.hey {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hey h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 170px;
+    text-transform: uppercase;
+    line-height: 0.85;
+    letter-spacing: -3px;
+    color: #F7F2E8;
+}
+
+.bouton {
+    margin-top: 30px;
+}
+
+.bouton a {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #5C1F28;
+    color: #F7F2E8;
+    border: 2px solid #F7F2E8;
+    font-size: 22px;
+    text-decoration: none;
+    transform: rotate(-2deg);
+}
+
+.bouton a:hover {
+    background-color: #F7F2E8;
+    color: #5C1F28;
 }
 
 
-.ecran { width : 600px;
-            height : 500px;
-            margin : 100px auto;
-            background-image : url( "images/pc.png");
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position : center;
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
+/* STYLE PAGE ABOUT ME */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.bouton { display: inline-block;
-    background-color: #ced4da;   /* Même gris que ta .fenetre */
-    color: black;
-    text-decoration: none;       /* Enlève le soulignement du lien */
-    padding: 5px 25px;           /* Taille du bouton */
-    margin-bottom: 15px;         /* Espace sous le bouton pour qu'il ne colle pas au bord */
-    border: 3px outset white;    /* Même effet 3D que ta fenêtre */
-    cursor: pointer; }
-
-
-/** Style accueil**/
-
-.musee {
-    background-color : #fff1e6;
+body {
+    background-color : #DDE5B6;
+    color: #343B20;
+    font-family: Georgia, serif;
+    padding: 28px 5%;
 }
 
-/* NAVIGATION */
+/* STICKERS ABOUT ME */
+
+.droite .paint {
+    position: absolute;
+    width: 200px;
+    height: auto;
+    top: 40px;
+    left: -40px;
+    z-index: 3;
+    transform: rotate(-8deg);
+}
+
+.droite img.smiski {
+    position: absolute;
+    width: 150px;
+    height: auto;
+    right: -30px;
+    bottom: -40px;
+    z-index: 3;
+    transform: rotate(8deg);
+}
+
+/* NAVIGATION : etoiles */
 
 .navigation {
     display: flex;
-    gap: 5px;
-    padding: 5px;
-    background-color: #d6d3ce;
-    border-bottom: 2px solid #999;
-}
-
-.navigation a {
-    background: #d6d3ce;
-    border: 3px outset white;
-    padding: 8px 20px;
-    color: black;
-    text-decoration: none;
-    font-family: Georgia, serif;
-}
-
-/* CONTENU */
-
-.contenu {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
-    padding: 50px;
-}
-
-/* PARTIE GAUCHE */
-
-.gauche h1 {
-    font-size: 65px;
-    line-height: 0.8;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px;
     margin-bottom: 20px;
 }
 
-.gauche h2 {
-    color: #35105e;
-    text-decoration: underline;
+.navigation a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 100px;
+    padding: 0 28px;
+    text-align: center;
+    background: url("images/etoile.png") center / contain no-repeat;
+    font-family: 'Anton', sans-serif;
+    font-size: 14px;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: #343B20;
+    text-decoration: none;
+    transform: rotate(-5deg);
+    border: 0;
+    box-shadow: none;
+}
+
+.navigation a:nth-child(even) {
+    transform: rotate(5deg);
+}
+
+.navigation a:hover {
+    transform: scale(1.1);
+    background-color: transparent;
+}
+
+/* MAIN */
+
+.aboutme {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 55px;
+}
+
+/* GAUCHE */
+
+.gauche {
+    padding-top: 5px;
+}
+
+
+
+.titre {
+    font-family: 'Silkscreen', monospace;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 0.95;
+    letter-spacing: -7px;
+    margin-bottom: 5px;
+}
+
+.nom {
+    font-size: 27px;
+    font-weight: bold;
+    font-style: italic;
+    color: #79517f;
+    margin: 10px 0;
+}
+
+.intro {
+    font-size: 12px;
+    line-height: 1.5;
+    max-width: 500px;
     font-style: italic;
 }
 
-.gauche p {
-    font-family: Georgia, serif;
-    max-width: 400px;
+/* SKILLS */
+
+.skills {
+    margin-top: 28px;
 }
 
-/* PARTIE DROITE */
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    text-decoration: underline;
+    color: #273d92;
+    margin-bottom: 12px;
+}
+
+.skill-list {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    border: 2px solid #777;
+    background: linear-gradient(145deg, #fff, #d6d6d6);
+    box-shadow: 2px 3px 0 #aaa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Silkscreen', monospace;
+    font-size: 11px;
+    font-weight: bold;
+    color: #403052;
+    transition: 0.2s;
+}
+
+.skill:hover {
+    transform: translateY(-5px) rotate(-8deg);
+    background: #d9c6e8;
+}
+
+/* EDUCATION AND EXPERIENCE */
+
+.info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 28px;
+}
+
+.info-item {
+    margin-bottom: 13px;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.info-item strong {
+    font-size: 12px;
+    font-style: italic;
+}
+
+.info-item .date {
+    font-size: 10px;
+    color: #777;
+}
+
+/* DROITE */
 
 .droite {
     position: relative;
-    padding-top: 20px;
+    min-height: 530px;
+    padding-top: 35px;
 }
 
-.fenetre-retro {
-    width: 300px;
-    background-color: #ced4da;
-    border: 3px outset white;
-    padding: 5px;
-    margin: 20px auto;
-}
+/* FENETRES */
 
-.fenetre-retro img {
-    width: 100%;
-    display: block;
+.fenetre {
+    background: #dedede;
+    border: 2px solid #777;
+    box-shadow: 3px 4px 0 rgba(0,0,0,0.2);
 }
-
-.barre {
-    background-color: #03045e;
+.fenetre-barre {
+    background: #192e83;
     color: white;
-    padding: 7px;
+    padding: 4px 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Silkscreen', monospace;
+    font-size: 11px;
+}
+
+.x {
+    background: #eee;
+    color: black;
+    border: 1px solid #333;
+    width: 18px;
+    height: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial;
     font-weight: bold;
 }
 
-.socials {
-    margin-left: 100px;
-    margin-top: -30px;
+/**ABOUT ME FENETRE **/
+/* FENETRE DU TEXTE */
+
+.texte-fenetre {
+    width: 100%;
+    background: #dedede;
+    transform: rotate(-1deg);
+    position: relative;
+    z-index: 1;
+}
+
+.texte-contenu {
+    padding: 25px;
+    color: #343B20;
+}
+
+/* PHOTO FENETRE */
+
+.photo-fenetre {
+    width: 75%;
+    margin-left: 10%;
+    margin-top : 40px;
+    transform: rotate(1deg);
+}
+
+.photo {
+    height: 320px;
+    overflow: hidden;
+    background: #c9c4d2;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* SOCIAL FENETRE */
+
+.social-fenetre {
+    position: absolute;
+    top: 370px;
+    right: -2%;
+    width: 76%;
+    z-index: 2;
+}
+
+.social-contenu {
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 2.5;
+}
+
+.social-contenu a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+}
+
+.social-contenu a:hover {
+    color: #79517f;
+}
+
+/* DECORATIONS */
+
+.sticker {
+    position: absolute;
+    font-family: 'Silkscreen', monospace;
+    color: #79517f;
+    font-size: 17px;
+    transform: rotate(12deg);
+}
+
+.sticker.1 {
+    top: 15px;
+    right: 0;
+}
+
+.sticker.2 {
+    bottom: 20px;
+    left: 0;
+    transform: rotate(-12deg);
+}
+
+  
+
+.site-name {
+    justify-self: start;
+    white-space: nowrap;
+}
+
+
+/* NAVIGATION VERTICALE A DROITE */
+
+/* NAVIGATION VERTICALE A DROITE */
+
+/* NAVIGATION ETOILES SANS BARRE */
+
+.side-navigation {
+    position: fixed;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    z-index: 1000;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.side-navigation .site-name,
+.side-navigation .online {
+    display: none;
+}
+
+.side-navigation .navigation {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 12;
+    padding: 0;
+    margin: 0;
+    width: auto;
+}
+
+.side-navigation .navigation a {
+    width: 165px;
+    height: 115px;
+    flex-shrink: 0;
+}
+
+/* ESPACE POUR LA NAVIGATION */
+
+body {
+    padding-right: 190px;
+}
+
+.online {
+    font-family: 'Silkscreen', sans-serif;
+    font-size: 11px;
+    color: #343B20;
+}
+
+/* Espace pour ne pas cacher le contenu */
+body {
+    padding-right: 190px;
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+    body:not(#accueil) {
+        padding: 18px 5%;
+    }
+
+    .contenu {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .droite {
+        min-height: 480px;
+        padding-top: 15px;
+    }
+
+    .photo-fenetre {
+        width: 80%;
+        margin-left: 5%;
+    }
+
+    .social-fenetre {
+        top: 290px;
+        right: 0;
+        width: 80%;
+    }
+
+    .info-grid {
+        gap: 15px;
+    }
+
+    #accueil .hey h1 {
+        font-size: clamp(64px, 16vw, 170px);
+    }
+
+    #accueil .home-stickers .paint {
+        width: 140px;
+        top: 4%;
+        left: 2%;
+    }
+
+    #accueil img.smiski {
+        width: 120px;
+    }
+
+    .navigation a {
+        width: 105px;
+        height: 78px;
+        font-size: 12px;
+        padding: 0 20px;
+    }
+}
+
+/* =========================
+   STYLE PARCOURS - PREMIERE VERSION
+   ========================= */
+
+.journey {
+    background-color: #fdf6f2;
+}
+
+.grande {
+    width: 100%;
+    max-width: 700px;
+    box-sizing: border-box;
+    margin-top: 60px;
+    margin-left: 40px;
+}
+
+.grande p {
+    padding: 0 20px;
 }
